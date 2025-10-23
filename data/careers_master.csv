@@ -1,0 +1,6 @@
+career_id,title,short_description,required_skills,typical_degree
+AI_DS,Data Scientist,"Analyze data, build statistical and ML models.","python,statistics,ml,data-visualization",Bachelors
+ML_ENG,Machine Learning Engineer,Productionize ML systems and deploy models.,"python,ml,software-engineering,devops",Bachelors
+SE,Software Engineer,"Design, build and maintain software systems.","programming,data-structures,algorithms,system-design",Bachelors
+UX,UX Designer,Design user interfaces and conduct user research.,"ui-design,prototyping,research,visual-design",Bachelors
+DATA_ENG,Data Engineer,Build reliable data pipelines and warehouses.,"sql,etl,python,big-data",Bachelors
